@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Matcher</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Resume–Job Match Analyzer</h1>
+
+
+<!-- Resume Upload & JD Form -->
+<form method="POST" enctype="multipart/form-data">
+    <label><b>Upload Resume (PDF / TXT):</b></label><br><br>
+    <input type="file" name="resume" required><br><br>
+
+    <label><b>Paste Job Description (JD):</b></label><br><br>
+    <textarea name="jd" rows="6" cols="60" required></textarea><br><br>
+
+    <button type="submit">Check Match</button>
+</form>
+
+<!-- Result Section -->
+{% if score is defined %}
+
+<div class="box">
+    <h2>Score: {{ score }}/100</h2>
+</div>
+
+<div class="box">
+    <h3>Missing Skills</h3>
+    <ul>
+        {% for skill in missing_skills %}
+            <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="box">
+    <h3>Strengths</h3>
+    <ul>
+        {% for skill in strengths %}
+            <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="box">
+    <h3>Suggestions</h3>
+    <ul>
+        {% for s in suggestions %}
+            <li>{{ s }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+{% endif %}
+
+</body>
+</html>

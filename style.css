@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 40px;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    width: 60%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 15px #ccc;
+}
+
+label {
+    font-weight: bold;
+}
+
+textarea, input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 6px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+ul {
+    list-style-type: square;
+}

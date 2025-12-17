@@ -1,0 +1,65 @@
+python
+java
+c
+c++
+sql
+mysql
+postgresql
+mongodb
+oracle
+
+machine learning
+deep learning
+artificial intelligence
+nlp
+computer vision
+data science
+data analysis
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+pytorch
+
+flask
+fastapi
+django
+rest api
+api development
+
+html
+css
+javascript
+bootstrap
+tailwind
+react
+nodejs
+express
+
+git
+github
+docker
+linux
+aws
+azure
+gcp
+
+data structures
+algorithms
+oops
+operating systems
+computer networks
+dbms
+
+power bi
+tableau
+excel
+
+unit testing
+pytest
+jupyter notebook
+
